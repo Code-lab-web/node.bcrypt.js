@@ -15,7 +15,7 @@
 #   docker rm "$CONTAINER"
 
 
-ARG FROM_IMAGE=node:18-bullseye
+ARG FROM_IMAGE=node:18.20.8-bookworm-slim
 #ARG FROM_IMAGE=arm32v7/node:16-bullseye
 #ARG FROM_IMAGE=arm64v8/node:16-bullseye
 FROM ${FROM_IMAGE}
